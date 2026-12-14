@@ -5,7 +5,7 @@ function _undef_default(v, default) = is_undef(v) ? default : v;
 
 module offset_if_not_0(delta) {
   if (delta == 0) {
-    // This can be considerably more perofrmant in some situations.
+    // This can be considerably more performant in some situations.
     children();
   } else {
     offset(delta) children();
