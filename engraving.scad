@@ -54,7 +54,7 @@ module engraved_comp(engraving_depth, epsilon = undef, negative_color = undef, p
       epsilon=epsilon,
       negative_color=negative_color,
       positive_color=positive_color
-    );
+    ) children();
 }
 
 module _text_for_engraving(text_string, size = undef, font = undef, halign = undef, valign = undef) {
