@@ -1,7 +1,7 @@
 {
 	"name": "scad",
 	"type": "module",
-	"version": "0.17.8",
+	"version": "0.17.9-dev",
 	"devDependencies": {
 		"@types/bun": "^1.1.14"
 	},
