@@ -1,3 +1,5 @@
+use <./duplicate.scad>
+
 module conditional_translate(condition, translation) {
   if (condition) {
     translate(translation) children();
@@ -17,6 +19,14 @@ module conditional_rotate(condition, rotation) {
 module conditional_mirror(condition, mirror_by) {
   if (condition) {
     mirror(mirror_by) children();
+  } else {
+    children();
+  }
+}
+
+module conditional_duplicate_and_mirror(condition, across = [1, 0, 0]) {
+  if (condition) {
+    duplicate_and_mirror(across) children();
   } else {
     children();
   }
