@@ -48,6 +48,14 @@ module conditional_front_half(condition) {
   }
 }
 
+module conditional_back_half(condition) {
+  if (condition) {
+    back_half() children();
+  } else {
+    children();
+  }
+}
+
 module conditional_left_half(condition) {
   if (condition) {
     left_half() children();
@@ -59,6 +67,22 @@ module conditional_left_half(condition) {
 module conditional_right_half(condition) {
   if (condition) {
     right_half() children();
+  } else {
+    children();
+  }
+}
+
+module conditional_top_half(condition) {
+  if (condition) {
+    top_half() children();
+  } else {
+    children();
+  }
+}
+
+module conditional_bottom_half(condition) {
+  if (condition) {
+    bottom_half() children();
   } else {
     children();
   }
