@@ -32,9 +32,9 @@ module conditional_duplicate_and_mirror(condition, across = [1, 0, 0]) {
   }
 }
 
-module conditional_color(condition, c) {
+module conditional_color(condition, c, alpha = 1.0) {
   if (condition) {
-    color(c) children();
+    color(c, alpha) children();
   } else {
     children();
   }
